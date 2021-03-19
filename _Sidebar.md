@@ -1,0 +1,1 @@
+- [OTM-JSON - 人工言語学Wiki](https://conlinguistics.wikia.org/ja/wiki/OTM-JSON)
